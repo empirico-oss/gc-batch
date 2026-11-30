@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Pin the Batch boot disk image to `batch-cos-stable-official-20261118-00-p01`.
+  The previous pin, `batch-cos-stable-official-20261001-00-p01`, is deprecated.
+  VMs booted from it start, but its Cloud Batch Agent (`20260930.00_p00`) never
+  registers, so tasks stay `PENDING` and the job never leaves `SCHEDULED`.
+
 ### Added
 
 - The `all-of-us` job profile now detects the workspace's region from the

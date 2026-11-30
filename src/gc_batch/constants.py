@@ -116,7 +116,7 @@ class Constants(CustomStrEnum):
     LOG_VOLUME_CONFIG = "/mnt/disks/data:/mnt/data"  # Volume configuration for Docker container
     CLOUD_SDK_IMAGE = "gcr.io/google.com/cloudsdktool/cloud-sdk:294.0.0-slim"  # Cloud SDK image
     BOOT_DISK_IMAGE = (
-        "batch-cos-stable-official-20261001-00-p01"  # Pinned boot disk image name for Batch job VMs
+        "batch-cos-stable-official-20261118-00-p01"  # Pinned boot disk image name for Batch job VMs
     )
 
 
