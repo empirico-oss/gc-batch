@@ -431,5 +431,5 @@ class TestBootDiskImage:
 
         boot_disk = job.allocation_policy.instances[0].policy.boot_disk
         assert boot_disk.image == (
-            "projects/batch-custom-image/global/images/batch-cos-stable-official-20261001-00-p01"
+            "projects/batch-custom-image/global/images/batch-cos-stable-official-20261118-00-p01"
         )

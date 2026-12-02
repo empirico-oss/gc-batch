@@ -7,8 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Pin the Batch boot disk image to `batch-cos-stable-official-20261118-00-p01`.
+  The previous pin, `batch-cos-stable-official-20261001-00-p01`, is deprecated.
+  VMs booted from it start, but its Cloud Batch Agent (`20260930.00_p00`) never
+  registers, so tasks stay `PENDING` and the job never leaves `SCHEDULED`.
+
 ### Added
 
+- The `all-of-us` job profile now detects the workspace's region from the
+  notebook VM instead of always using `us-central1`, so it works in workspaces
+  created in other regions. If the region cannot be detected, `create` warns and
+  falls back to `us-central1`.
+- `JobProfile.region_from_environment` and a `{region}` placeholder in
+  `JobProfile.subnetwork`, so custom profiles can do the same.
+- `create --location`, and `BatchJobConfig.apply_profile(profile, region=...)`,
+  to choose the job's region over the profile's. The global `--location` does the
+  same for `create`.
 - Automatic retry with exponential backoff when the Batch API returns a
   rate-limit error (`429 ResourceExhausted`, e.g. the "Read requests per
   minute per region" quota). `GCBatchClient.get_job` and `list_jobs` — the
@@ -32,6 +48,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   while polling) and GCS log reads (`GCSLogReader` object listing and
   downloads). The Batch API write calls (`create_job`, `cancel_job`) are
   intentionally not retried, so submission failures surface immediately.
+
+### Changed
+
+- When `--location` is not given, every command now uses the region of the
+  machine it runs on: the GCE metadata server first, then gcloud's
+  `compute/region`, else `us-central1` as before. It prints the detected region
+  to stderr. This changes the default for anyone on a GCE VM outside
+  `us-central1`, or with `compute/region` set in gcloud.
+- With `--job-profile`, `create` places the job in the profile's region unless
+  `--location` is given; it used to be created in `us-central1` regardless.
 
 ## [0.2.0]
 
