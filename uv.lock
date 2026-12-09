@@ -386,7 +386,7 @@ wheels = [
 
 [[package]]
 name = "google-cloud-batch"
-version = "0.22.5"
+version = "0.22.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-api-core", extra = ["grpc"] },
@@ -395,9 +395,9 @@ dependencies = [
     { name = "proto-plus" },
     { name = "protobuf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/10/71/45402db5114b29091f50c1e98f8999d1feb58f9e5ac5d1c24b8f92b92400/google_cloud_batch-0.22.5.tar.gz", hash = "sha256:eada4e5847d94b11df94f8bff59ce81ba2c9df2b7a69e5f58530ab173358f157", size = 211241, upload-time = "2026-11-05T18:39:48.3Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/16/41/27cc5409a9d3cb7693a6a8d9885cc1f1e0d59e82f353d6c725ee816ce53d/google_cloud_batch-0.22.6.tar.gz", hash = "sha256:31450c5aa12fd88143fc530452a175306ef96c08eafcef13edc3eb8197fdb973", size = 212171, upload-time = "2026-12-03T19:49:08.959Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1e/01/584eb45e8f7dec0107b0919bc930c88ac8ca003c865f6262f2ba74021bd1/google_cloud_batch-0.22.5-py3-none-any.whl", hash = "sha256:db6e2021687d6b31cef67b9262898d2561b7a0b52c29c9be3ef01add9ac29c49", size = 183393, upload-time = "2026-11-05T18:39:08.315Z" },
+    { url = "https://files.pythonhosted.org/packages/cf/7f/9f4d54f483514be68acaa35f4f172bf94cbb52e15007c6243751a608f334/google_cloud_batch-0.22.6-py3-none-any.whl", hash = "sha256:f76ddc3e70b669bca255e6a54201ff931a3c4b01c8b68c92214d25e6ee345a34", size = 184095, upload-time = "2026-12-03T19:48:38.46Z" },
 ]
 
 [[package]]
@@ -415,7 +415,7 @@ wheels = [
 
 [[package]]
 name = "google-cloud-logging"
-version = "3.17.1"
+version = "3.17.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-api-core", extra = ["grpc"] },
@@ -429,14 +429,14 @@ dependencies = [
     { name = "proto-plus" },
     { name = "protobuf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1d/e4/d3e9a809fc57ec1aa1aaf98e5da740e5b02d97070856c9d70f3f9cfb1c35/google_cloud_logging-3.17.1.tar.gz", hash = "sha256:24af44573642b4c3f0154d34511ddac89589824ee802ee743464022845322327", size = 293812, upload-time = "2026-11-22T01:00:10.067Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/30/04/b7fdd245af0ba6443e26667f87b2533ae21718665dcde5345728c40d8863/google_cloud_logging-3.17.2.tar.gz", hash = "sha256:523b940b52d5f2b884b5a18998168eadc0a02c0855a9be580f60d824d1ca1735", size = 294590, upload-time = "2026-12-03T00:20:27.561Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/42/26/ed9840af0b2e8da5ed8a7cd0f2b422314827df3fbdce3b0c6177f1f13eec/google_cloud_logging-3.17.1-py3-none-any.whl", hash = "sha256:c347426cc8aea05ad5f6fc12ebd013329c3387c378f4669a8e53e1b44f998981", size = 234217, upload-time = "2026-11-22T01:00:08.38Z" },
+    { url = "https://files.pythonhosted.org/packages/dc/a0/0b7d5dff9f267f72d873a1b31a5aebc9620d981677f7c37b3e48fca5f744/google_cloud_logging-3.17.2-py3-none-any.whl", hash = "sha256:89fc9d898e984aa22b90e4c628e2fade038f4d6bbe80516f18255114edc9df98", size = 234296, upload-time = "2026-12-03T00:20:26.235Z" },
 ]
 
 [[package]]
 name = "google-cloud-storage"
-version = "3.17.2"
+version = "3.17.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-api-core" },
@@ -446,9 +446,9 @@ dependencies = [
     { name = "google-resumable-media" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/32/88/b90f3c94896ee5a8ae3eda9af98a6847c395eb15e9917fb43ffeb48a584e/google_cloud_storage-3.17.2.tar.gz", hash = "sha256:ef92d6520abd37c757a962f8702c72786ff833f8d5aa6ebeb528a0688189f64c", size = 17359031, upload-time = "2026-11-23T18:19:56.097Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/16/a7/9a5b57ff1934f4a617462df49d38d62a25b846cc053cf69f3ad8a5cad2bd/google_cloud_storage-3.17.3.tar.gz", hash = "sha256:521afd82fe5e4b160fa1a884e3dad60fa3b557e9fe2068f2951e4f5b0a5e0603", size = 17372042, upload-time = "2026-12-04T02:00:56.742Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/94/00/0fe4cb53eb14046ad9ea5462f683491a43128646b6d3656cb3f58e337a77/google_cloud_storage-3.17.2-py3-none-any.whl", hash = "sha256:5d5a1d0c9d6a4f96180a35a958bbfe81bf57ad2fab87e4ee9f78117b8d5f5f68", size = 346718, upload-time = "2026-11-23T18:19:54.215Z" },
+    { url = "https://files.pythonhosted.org/packages/43/39/ebbc46df3f75a27af3cb1009f4bc99b16bc9b8ce9a1f11195d15cdf98b6b/google_cloud_storage-3.17.3-py3-none-any.whl", hash = "sha256:33c18ec306f75c8e7f2e82b560849dd5d33bc5732ca2158531518fdcf8465ab9", size = 349397, upload-time = "2026-12-04T02:00:54.844Z" },
 ]
 
 [[package]]
